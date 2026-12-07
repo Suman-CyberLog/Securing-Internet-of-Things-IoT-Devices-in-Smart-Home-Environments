@@ -8,7 +8,7 @@ A hands-on IoT security project focused on assessing and hardening a simulated s
 
 **Objective**: Secure a smart-home IoT ecosystem against unauthorized access, data interception, firmware tampering, and network-based attacks.
 
-**Technologies**: Python, OpenSSL, Suricata IDS, Docker, Linux Firewall (UFW/IPTables), TLS/mTLS, AES-256-GCM.
+**Technologies**: Python, OpenSSL, Suricata IDS, Docker, TLS/mTLS, AES-256-GCM.
 
 **Lab Environment**\
 Ubuntu Server – IoT telemetry server and security services\
